@@ -31,3 +31,5 @@ Grad-CAM visualized which image regions influenced classification decisions by h
 The Grad-CAM heatmap showed scattered activation across the central region of grain images. While not perfectly focused on individual grain features, the activation was concentrated in the image center where grains are typically located, rather than on background edges or watermarks. This suggests the model learned to identify grain-related textures, though further training could sharpen focus.
 14. Why is explainability important in real-world AI applications?
 Explainability is critical for: (1) Trust — users need to understand why decisions are made; (2) Debugging — identifying when models use spurious features (e.g., background instead of object); (3) Regulatory compliance — laws like GDPR require explainable decisions; (4) Bias detection — revealing if models discriminate based on irrelevant features; (5) Scientific validation — ensuring models learn biologically/physically meaningful patterns.
+--------------
+https://colab.research.google.com/drive/1OxUXCUI6c5XU88sbx0_i5bC2e0K1e-Ey
